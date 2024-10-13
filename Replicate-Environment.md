@@ -11,15 +11,15 @@
 * Initialize rosdep`sudo rosdep init` `rosdep update`
 * Install catkin `sudo apt install catkin`
 * Install required ROS packages for this project: `sudo apt-get install -y ros-noetic-joy libftdi-dev ros-noetic-openslam-gmapping ros-noetic-base-local-planner ros-noetic-clear-costmap-recovery ros-noetic-move-base-msgs ros-noetic-navfn ros-noetic-rotate-recovery xsltproc ros-noetic-map-server ros-noetic-amcl ros-noetic-dwa-local-planner ros-noetic-rosbridge-* ros-noetic-ecl-console ros-noetic-ecl-command-line ros-noetic-ecl-converters ros-noetic-ecl-devices ros-noetic-ecl-geometry ros-noetic-ecl-mobile-robot ros-noetic-ecl-sigslots ros-noetic-ecl-time python3-empy ros-noetic-ddynamic-reconfigure ros-noetic-teb-local-planner`
+
+## Setup Project Working Directory
+- In the home directory: `git clone https://github.com/Doge-God/tc_bot_1.git`
+- Create venv called `env` with _**Python 3.10**_
+
 ## PyAudio
-
 - `sudo apt install python3-pyaudio`
-
 - sudo apt install portaudio19-dev
-- pip install PyAudio
-- 
-
----
+- pip install PyAudio 
 
 ## Network Setup
 
@@ -46,7 +46,6 @@
 - On base station pc, use as core: `roscore`
 - On TurtleBot pc: `export ROS_MASTER_URI=http://<addr or hostname>:11311`
 
----
 
 ## Peripherals
 
