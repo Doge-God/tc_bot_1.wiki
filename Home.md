@@ -5,7 +5,7 @@ These will be used consistently across this Wiki.
 
 # Quick Start
 * For _**robot operators**_: navigate to [Usage](https://github.com/Doge-God/tc_bot_1/wiki/Usage)
-* For _**developer or technical staff**_ intending to maintain, extend or replicate this implementation: see [Replicate Environment](https://github.com/Doge-God/tc_bot_1/wiki/Replicate-Environment) to re-create development environment. See [Technical Overview](https://github.com/Doge-God/tc_bot_1/wiki/Technical-Overview) for brief codebase breakdown.
+* For _**developer or technical staff**_ intending to maintain, extend or replicate this implementation: see [Replicate Environment](https://github.com/Doge-God/tc_bot_1/wiki/Replicate-Environment) to re-create the development environment. See [Technical Overview](https://github.com/Doge-God/tc_bot_1/wiki/Technical-Overview) for a brief codebase breakdown.
 
 <img src="https://github.com/user-attachments/assets/78a946aa-0c37-482d-9ea4-beadc04d482d" width="49%"> | 
 <img src="https://github.com/user-attachments/assets/b9a5ee98-0900-40cd-9f65-b200557f9c82" width="49%">
