@@ -9,7 +9,7 @@
 
 # Node Implementations
 - Nodes are implemented following an object-oriented-programming paradigm. 
-- Each Python module in `/scripts` a main class that encapsulates data and functionality of a node.
+- Each Python module in `/scripts` contains a main class that encapsulates data and functionality of a node.
 - When the module run as an executable, a new instance of the class is instantiated, and its `run` function is executed.
 
 # Launch Behavior
