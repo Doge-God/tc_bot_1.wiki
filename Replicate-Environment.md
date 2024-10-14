@@ -1,5 +1,6 @@
 # Prerequisites
 * OS: [Ubuntu 20.04.6 LTS (Focal Fossa)](https://releases.ubuntu.com/focal)
+* Basic Python concepts.
 * [Alt install of Python 3.10](https://gist.github.com/rutcreate/c0041e842f858ceb455b748809763ddb)
 # Install ROS Noetic
 * Setup source list: `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
