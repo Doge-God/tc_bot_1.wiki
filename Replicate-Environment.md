@@ -23,31 +23,6 @@
 - `sudo apt install portaudio19-dev`
 - `pip install PyAudio `
 
-## Network Setup
-- Download ssh tools
-    - `sudo apt install openssh-server`
-    - `sudo apt install openssh-client`
-- Create key: `ssh-keygen -t rsa`
-- `ssh-copy-id <remote-usr>@<ip-addr>`
-- Set new hostname `hostnamectl set-hostname <new-hostname>`
-
-- Add other PC’s hostname to resolve name, add this PC’s host name and IP too
-    - Open host file with text editor (nano): `sudo nano /etc/hosts`
-    - Confirm changes and save: ctrl + o → enter
-    - Exit editor: ctrl + x
-
-- Ping each other just in case
-- Also check with netcat
-    - On A: `netcat -l 1234`
-    - On B: `netcat A 1234`
-    - Vice versa
-
-- Set ROS_HOSTNAME to this pc’s hostname: `export ROS_HOSTNAME=<name here>`
-    - OR ROS_IP to this pc’s ip
-- On base station pc, use as core: `roscore`
-- On TurtleBot pc: `export ROS_MASTER_URI=http://<addr or hostname>:11311`
-
-
 ## Set Correct USB Rules for Depth Camera
 - Depth camera setup, in src/ros_astra_camea:
     - `sudo cp 56-orbbec-usb.rules /etc/udev/rules.d/`
@@ -70,3 +45,29 @@
 ## Install Python Packages
 - Navigate to `~/tc_bot_1`
 - Install packages in requirements.txt: `pip install -r requirements.txt`
+
+
+# Network Setup
+- Skip this step if you already have 2 devices that can communicate through ROS
+- Download ssh tools
+    - `sudo apt install openssh-server`
+    - `sudo apt install openssh-client`
+- Create key: `ssh-keygen -t rsa`
+- `ssh-copy-id <remote-usr>@<ip-addr>`
+- Set new hostname `hostnamectl set-hostname <new-hostname>`
+
+- Add other PC’s hostname to resolve name, add this PC’s host name and IP too
+    - Open host file with text editor (nano): `sudo nano /etc/hosts`
+    - Confirm changes and save: ctrl + o → enter
+    - Exit editor: ctrl + x
+
+- Ping each other just in case
+- Also check with netcat
+    - On A: `netcat -l 1234`
+    - On B: `netcat A 1234`
+    - Vice versa
+
+- Set ROS_HOSTNAME to this pc’s hostname: `export ROS_HOSTNAME=<name here>`
+    - OR ROS_IP to this pc’s ip
+- On base station pc, use as core: `roscore`
+- On TurtleBot pc: `export ROS_MASTER_URI=http://<addr or hostname>:11311`
