@@ -72,5 +72,5 @@
 
 - Set ROS_HOSTNAME to this pc’s hostname: `export ROS_HOSTNAME=<name here>`
     - OR ROS_IP to this pc’s ip
-- On base station pc, use as core: `roscore`
-- On TurtleBot pc: `export ROS_MASTER_URI=http://<addr or hostname>:11311`
+- Control: use as core: `roscore`
+- Onboard: `export ROS_MASTER_URI=http://<addr or hostname>:11311`
