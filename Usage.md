@@ -56,7 +56,18 @@
 
 ### control/tts_node
 - **tts_method**: TTS engine. Espeak is more robotic but more configurable. Piper is more natural but limited. 
-- **
+- **volume**: volume
+- **pitch**: pitch
+- **speed**: speed in words per minute
+- **capital_behaviour**: how engine handles encountering capital letters, effect unknown.
+- **piper_bitrate**: bitrate to play Piper audio. Higher is faster. Voices ending in L has nominal bitrate of 16000, otherwise the default is 22050.
+- **piper_voice**: available voice model that piper can use.
+
+## Teleop with Controller
+- Ensure an Xbox One controller is plugged in. 
+- The left shoulder button is the dead man switch. Other controls are only active if this button is held down. It is advised to not let go of this button when the robot is moving as it triggers an emergency stop. 
+- Left stick controls forward and backward movement. 
+- Right stick controls left and right movement.
 
 
 
