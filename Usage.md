@@ -1,6 +1,6 @@
 # Prerequisite Knowledge
 
-- **IMPORTANT**: Do **NOT** copy any code enclosed with `<>`. Interpret in context.
+- **IMPORTANT**: Do **NOT** copy any code enclosed with `<>`. Interpret enclosed content in context.
 ## Linux Terminal Basics:
 - List all files & folder under current folder: `ls`
 - Enter folder: `cd <folder name>`
