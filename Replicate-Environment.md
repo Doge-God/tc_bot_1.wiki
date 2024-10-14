@@ -39,8 +39,11 @@
 - `sudo apt install libttspico-utils`
 
 ## Install Piper
-- Create new directory `~/piper`
+- Create directory `~/piper`
 - Download and extract [Piper](https://github.com/rhasspy/piper/releases/tag/2023.11.14-2) for Linux x86_64, move content into `~/piper`
+- Create directory `~/piper/models`
+- Download models specified in [TTS Node](https://github.com/Doge-God/tc_bot_1/blob/main/src/tc_1/scripts/tts_node.py)'s constructor from [Piper demo](https://rhasspy.github.io/piper-samples/)
+- Place the downloaded .onnx file and the .json file. Ensure the file name of the json file is exactly `<name_of_onnx_file_without_extension_name>.onnx.json`
 
 ## Install Python Packages
 - Navigate to `~/tc_bot_1`
