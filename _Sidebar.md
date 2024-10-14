@@ -1,4 +1,4 @@
-[# Home](https://github.com/Doge-God/tc_bot_1/wiki)
+# [Home](https://github.com/Doge-God/tc_bot_1/wiki)
 
 # For Operators
 ## [Usage](https://github.com/Doge-God/tc_bot_1/wiki/Usage)
